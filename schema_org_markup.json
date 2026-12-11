@@ -4,7 +4,7 @@
   "name": "Shenzhen Yongxinyuan Anti-static Technology Co., Ltd.",
   "alternateName": "深圳市永新源防静电科技有限公司",
   "url": "",
-  "description": "Manufacturer and exporter of cleanroom wipes and industrial wipes for contamination control applications across semiconductor, electronics, medical device, and precision manufacturing industries.",
+  "description": "Shenzhen Yongxinyuan manufactures cleanroom wiping cloths and industrial wipes in Longhua, Shenzhen. Material and cut dimensions are specified for each order. Cutting and edge finish are confirmed for the selected material and application. Samples and third-party testing can be arranged on request. Test results apply to the sample and test scope. No product cleanliness class or certification is claimed.",
   "foundingDate": "2013-04-07",
   "email": "",
   "telephone": "",
@@ -29,10 +29,9 @@
       "@type": "Offer",
       "itemOffered": {
         "@type": "Product",
-        "name": "Superfine Fiber Lint-Free Cleanroom Wipes",
-        "description": "100% polyester superfine fiber knitted wipes. Confirm model-specific cleanliness and performance with applicable test data.",
-        "category": "Cleanroom Wipes > Superfine Fiber",
-        "material": "100% Polyester Superfine Fiber",
+        "name": "Polyester Double-Knit Wipes",
+        "description": "Confirm construction, material composition and cut dimensions for the intended application. Samples and third-party testing can be arranged on request. Test results apply to the sample and test scope. No product cleanliness class or certification is claimed.",
+        "category": "Wipes > Polyester Double-Knit",
         "brand": {
           "@type": "Brand",
           "name": "Shenzhen Yongxinyuan Anti-static Technology Co., Ltd."
@@ -43,10 +42,9 @@
       "@type": "Offer",
       "itemOffered": {
         "@type": "Product",
-        "name": "100% Polyester Double-Knit Cleanroom Wipes",
-        "description": "100% polyester double-knit cleanroom wipes. The 9×9 in item is a featured configuration within this product category; confirm exact model specifications and test evidence.",
-        "category": "Cleanroom Wipes > 100% Polyester Double-Knit",
-        "material": "100% Polyester Double-Knit",
+        "name": "Polyester Double-Knit Wipes",
+        "description": "Confirm construction, material composition and cut dimensions for the intended application. Samples and third-party testing can be arranged on request. Test results apply to the sample and test scope. No product cleanliness class or certification is claimed.",
+        "category": "Wipes > Polyester Double-Knit",
         "brand": {
           "@type": "Brand",
           "name": "Shenzhen Yongxinyuan Anti-static Technology Co., Ltd."
@@ -57,10 +55,9 @@
       "@type": "Offer",
       "itemOffered": {
         "@type": "Product",
-        "name": "0609 Airlaid Paper Wiping Products",
-        "description": "Single-layer airlaid wiping paper made with 55% cellulose and 45% polyester nonwoven. Confirm specifications for the selected model.",
-        "category": "Industrial Wipes > Airlaid Paper Wipes",
-        "material": "55% Cellulose + 45% Polyester Nonwoven",
+        "name": "0609 Airlaid Wiping Paper",
+        "description": "0609 Airlaid wiping paper is listed separately. Confirm material, dimensions and packaging for the selected item. Samples and third-party testing can be arranged on request. Test results apply to the sample and test scope. No product cleanliness class or certification is claimed.",
+        "category": "Wiping Paper",
         "brand": {
           "@type": "Brand",
           "name": "Shenzhen Yongxinyuan Anti-static Technology Co., Ltd."
@@ -89,10 +86,9 @@
     "itemListElement": [
       {
         "@type": "Product",
-        "name": "Superfine Fiber Lint-Free Cleanroom Wipes",
-        "description": "100% polyester superfine fiber knitted wipes. Confirm model-specific cleanliness and performance with applicable test data.",
-        "category": "Cleanroom Wipes > Superfine Fiber",
-        "material": "100% Polyester Superfine Fiber",
+        "name": "Polyester Double-Knit Wipes",
+        "description": "Confirm construction, material composition and cut dimensions for the intended application. Samples and third-party testing can be arranged on request. Test results apply to the sample and test scope. No product cleanliness class or certification is claimed.",
+        "category": "Wipes > Polyester Double-Knit",
         "brand": {
           "@type": "Brand",
           "name": "Shenzhen Yongxinyuan Anti-static Technology Co., Ltd."
@@ -100,10 +96,9 @@
       },
       {
         "@type": "Product",
-        "name": "100% Polyester Double-Knit Cleanroom Wipes",
-        "description": "100% polyester double-knit cleanroom wipes. The 9×9 in item is a featured configuration within this product category; confirm exact model specifications and test evidence.",
-        "category": "Cleanroom Wipes > 100% Polyester Double-Knit",
-        "material": "100% Polyester Double-Knit",
+        "name": "Polyester Double-Knit Wipes",
+        "description": "Confirm construction, material composition and cut dimensions for the intended application. Samples and third-party testing can be arranged on request. Test results apply to the sample and test scope. No product cleanliness class or certification is claimed.",
+        "category": "Wipes > Polyester Double-Knit",
         "brand": {
           "@type": "Brand",
           "name": "Shenzhen Yongxinyuan Anti-static Technology Co., Ltd."
@@ -111,10 +106,9 @@
       },
       {
         "@type": "Product",
-        "name": "0609 Airlaid Paper Wiping Products",
-        "description": "Single-layer airlaid wiping paper made with 55% cellulose and 45% polyester nonwoven. Confirm specifications for the selected model.",
-        "category": "Industrial Wipes > Airlaid Paper Wipes",
-        "material": "55% Cellulose + 45% Polyester Nonwoven",
+        "name": "0609 Airlaid Wiping Paper",
+        "description": "0609 Airlaid wiping paper is listed separately. Confirm material, dimensions and packaging for the selected item. Samples and third-party testing can be arranged on request. Test results apply to the sample and test scope. No product cleanliness class or certification is claimed.",
+        "category": "Wiping Paper",
         "brand": {
           "@type": "Brand",
           "name": "Shenzhen Yongxinyuan Anti-static Technology Co., Ltd."
