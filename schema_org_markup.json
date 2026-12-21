@@ -3,8 +3,8 @@
   "@type": "Organization",
   "name": "Shenzhen Yongxinyuan Anti-static Technology Co., Ltd.",
   "alternateName": "深圳市永新源防静电科技有限公司",
-  "url": "",
-  "description": "Shenzhen Yongxinyuan manufactures cleanroom wiping cloths and industrial wipes in Longhua, Shenzhen. Material and cut dimensions are specified for each order. Cutting and edge finish are confirmed for the selected material and application. Samples and third-party testing can be arranged on request. Test results apply to the sample and test scope. No product cleanliness class or certification is claimed.",
+  "url": "https://cmdcsz-collab.github.io/cleanroom-wiper/",
+  "description": "Yongxinyuan manufactures polyester double-knit and microfiber cleanroom wipes in Longhua, Shenzhen, China. We cut wipes to your dimensions and confirm cold cutting, laser sealing or ultrasonic sealing for the selected fabric. Samples and third-party testing are available on request.",
   "foundingDate": "2013-04-07",
   "email": "",
   "telephone": "",
@@ -29,9 +29,9 @@
       "@type": "Offer",
       "itemOffered": {
         "@type": "Product",
-        "name": "Polyester Double-Knit Wipes",
-        "description": "Confirm construction, material composition and cut dimensions for the intended application. Samples and third-party testing can be arranged on request. Test results apply to the sample and test scope. No product cleanliness class or certification is claimed.",
-        "category": "Wipes > Polyester Double-Knit",
+        "name": "Superfine Fiber Wipes",
+        "description": "For microfiber wipes, ask about catalog series 2009 or 3009. Confirm the blend, weave and cut size for your application. Samples and third-party testing can be arranged on request. Test results apply to the sample and test scope. No product cleanliness class or certification is claimed.",
+        "category": "Wipes > Microfiber",
         "brand": {
           "@type": "Brand",
           "name": "Shenzhen Yongxinyuan Anti-static Technology Co., Ltd."
@@ -43,7 +43,7 @@
       "itemOffered": {
         "@type": "Product",
         "name": "Polyester Double-Knit Wipes",
-        "description": "Confirm construction, material composition and cut dimensions for the intended application. Samples and third-party testing can be arranged on request. Test results apply to the sample and test scope. No product cleanliness class or certification is claimed.",
+        "description": "For polyester wipes, ask about catalog series 1009. Confirm the knit, fabric weight and edge finish for your order. Samples and third-party testing can be arranged on request. Test results apply to the sample and test scope. No product cleanliness class or certification is claimed.",
         "category": "Wipes > Polyester Double-Knit",
         "brand": {
           "@type": "Brand",
@@ -86,9 +86,9 @@
     "itemListElement": [
       {
         "@type": "Product",
-        "name": "Polyester Double-Knit Wipes",
-        "description": "Confirm construction, material composition and cut dimensions for the intended application. Samples and third-party testing can be arranged on request. Test results apply to the sample and test scope. No product cleanliness class or certification is claimed.",
-        "category": "Wipes > Polyester Double-Knit",
+        "name": "Superfine Fiber Wipes",
+        "description": "For microfiber wipes, ask about catalog series 2009 or 3009. Confirm the blend, weave and cut size for your application. Samples and third-party testing can be arranged on request. Test results apply to the sample and test scope. No product cleanliness class or certification is claimed.",
+        "category": "Wipes > Microfiber",
         "brand": {
           "@type": "Brand",
           "name": "Shenzhen Yongxinyuan Anti-static Technology Co., Ltd."
@@ -97,7 +97,7 @@
       {
         "@type": "Product",
         "name": "Polyester Double-Knit Wipes",
-        "description": "Confirm construction, material composition and cut dimensions for the intended application. Samples and third-party testing can be arranged on request. Test results apply to the sample and test scope. No product cleanliness class or certification is claimed.",
+        "description": "For polyester wipes, ask about catalog series 1009. Confirm the knit, fabric weight and edge finish for your order. Samples and third-party testing can be arranged on request. Test results apply to the sample and test scope. No product cleanliness class or certification is claimed.",
         "category": "Wipes > Polyester Double-Knit",
         "brand": {
           "@type": "Brand",
