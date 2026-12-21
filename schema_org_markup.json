@@ -1,122 +1,22 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "https://cmdcsz-collab.github.io/cleanroom-wiper/#organization",
   "name": "Shenzhen Yongxinyuan Anti-static Technology Co., Ltd.",
   "alternateName": "深圳市永新源防静电科技有限公司",
   "url": "https://cmdcsz-collab.github.io/cleanroom-wiper/",
-  "description": "Yongxinyuan manufactures polyester double-knit and microfiber cleanroom wipes in Longhua, Shenzhen, China. We cut wipes to your dimensions and confirm cold cutting, laser sealing or ultrasonic sealing for the selected fabric. Samples and third-party testing are available on request.",
-  "foundingDate": "2013-04-07",
-  "email": "",
-  "telephone": "",
+  "logo": "https://cmdcsz-collab.github.io/cleanroom-wiper/company-logo.jpg",
+  "email": "cmdcsz@gmail.com",
+  "telephone": "+86-137-1418-5883",
+  "description": "Yongxinyuan manufactures polyester double-knit and microfiber cleanroom wipes in Longhua, Shenzhen, China. We cut wipes to your dimensions and confirm cold cutting, laser sealing or ultrasonic sealing for the selected fabric. Samples and third-party testing are available on request. Test results apply only to the sample and tests performed. No product cleanliness class or certification is claimed.",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Shenzhen",
     "addressRegion": "Guangdong",
     "addressCountry": "CN"
   },
-  "manufacturer": {
-    "@type": "Organization",
-    "name": "Shenzhen Yongxinyuan Anti-static Technology Co., Ltd.",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Longhua, Shenzhen",
-      "addressRegion": "Guangdong",
-      "addressCountry": "CN"
-    }
-  },
-  "makesOffer": [
-    {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Product",
-        "name": "Superfine Fiber Wipes",
-        "description": "For microfiber wipes, ask about catalog series 2009 or 3009. Confirm the blend, weave and cut size for your application. Samples and third-party testing can be arranged on request. Test results apply to the sample and test scope. No product cleanliness class or certification is claimed.",
-        "category": "Wipes > Microfiber",
-        "brand": {
-          "@type": "Brand",
-          "name": "Shenzhen Yongxinyuan Anti-static Technology Co., Ltd."
-        }
-      }
-    },
-    {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Product",
-        "name": "Polyester Double-Knit Wipes",
-        "description": "For polyester wipes, ask about catalog series 1009. Confirm the knit, fabric weight and edge finish for your order. Samples and third-party testing can be arranged on request. Test results apply to the sample and test scope. No product cleanliness class or certification is claimed.",
-        "category": "Wipes > Polyester Double-Knit",
-        "brand": {
-          "@type": "Brand",
-          "name": "Shenzhen Yongxinyuan Anti-static Technology Co., Ltd."
-        }
-      }
-    },
-    {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Product",
-        "name": "0609 Airlaid Wiping Paper",
-        "description": "0609 Airlaid wiping paper is listed separately. Confirm material, dimensions and packaging for the selected item. Samples and third-party testing can be arranged on request. Test results apply to the sample and test scope. No product cleanliness class or certification is claimed.",
-        "category": "Wiping Paper",
-        "brand": {
-          "@type": "Brand",
-          "name": "Shenzhen Yongxinyuan Anti-static Technology Co., Ltd."
-        }
-      }
-    }
-  ],
   "industry": "Cleanroom Consumables Manufacturing and Export",
-  "keywords": [
-    "cleanroom wipes supplier",
-    "cleanroom wipes China",
-    "ESD wipes supplier",
-    "polyester cleanroom wipes",
-    "industrial wipes manufacturer",
-    "contamination control",
-    "semiconductor cleaning wipes",
-    "PCB manufacturing wipes",
-    "cleanroom consumables",
-    "laser cut wipes",
-    "China cleanroom supplies",
-    "cleanroom wiping solutions"
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Yongxinyuan Product Categories",
-    "itemListElement": [
-      {
-        "@type": "Product",
-        "name": "Superfine Fiber Wipes",
-        "description": "For microfiber wipes, ask about catalog series 2009 or 3009. Confirm the blend, weave and cut size for your application. Samples and third-party testing can be arranged on request. Test results apply to the sample and test scope. No product cleanliness class or certification is claimed.",
-        "category": "Wipes > Microfiber",
-        "brand": {
-          "@type": "Brand",
-          "name": "Shenzhen Yongxinyuan Anti-static Technology Co., Ltd."
-        }
-      },
-      {
-        "@type": "Product",
-        "name": "Polyester Double-Knit Wipes",
-        "description": "For polyester wipes, ask about catalog series 1009. Confirm the knit, fabric weight and edge finish for your order. Samples and third-party testing can be arranged on request. Test results apply to the sample and test scope. No product cleanliness class or certification is claimed.",
-        "category": "Wipes > Polyester Double-Knit",
-        "brand": {
-          "@type": "Brand",
-          "name": "Shenzhen Yongxinyuan Anti-static Technology Co., Ltd."
-        }
-      },
-      {
-        "@type": "Product",
-        "name": "0609 Airlaid Wiping Paper",
-        "description": "0609 Airlaid wiping paper is listed separately. Confirm material, dimensions and packaging for the selected item. Samples and third-party testing can be arranged on request. Test results apply to the sample and test scope. No product cleanliness class or certification is claimed.",
-        "category": "Wiping Paper",
-        "brand": {
-          "@type": "Brand",
-          "name": "Shenzhen Yongxinyuan Anti-static Technology Co., Ltd."
-        }
-      }
-    ]
-  },
-  "sameAs": [
-    "https://www.linkedin.com/in/%E6%95%8F%E4%B8%9C-%E9%99%88-521404416/"
-  ]
+  "keywords": "cleanroom wipes supplier China, cleanroom wipes manufacturer, ESD wipes, polyester cleanroom wipes, industrial wipes, contamination control",
+  "mainEntityOfPage": "https://cmdcsz-collab.github.io/cleanroom-wiper/",
+  "foundingDate": "2013-04-07"
 }
