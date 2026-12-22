@@ -11,6 +11,7 @@
   "description": "Yongxinyuan manufactures polyester double-knit and microfiber cleanroom wipes in Longhua, Shenzhen, China. We cut wipes to your dimensions and confirm cold cutting, laser sealing or ultrasonic sealing for the selected fabric. Samples and third-party testing are available on request. Test results apply only to the sample and tests performed. No product cleanliness class or certification is claimed.",
   "address": {
     "@type": "PostalAddress",
+    "streetAddress": "Room 301, No. 45, Diaoyutai Industrial Zone, Taoyuan Community, Dalang Subdistrict, Longhua District",
     "addressLocality": "Shenzhen",
     "addressRegion": "Guangdong",
     "addressCountry": "CN"
